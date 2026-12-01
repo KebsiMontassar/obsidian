@@ -1,7 +1,6 @@
 
 Ce qui a changé dans Rotarchi, du plus récent au plus ancien. Chaque ligne renvoie vers sa note de thème.
 
-test
 ## 2026-12-01
 - [[Mêmes chiffres partout]] — Un seul jeu de chiffres dans toute l'application
 - [[Surface de plancher (SDP)]] — Le moteur de génération utilise de vraies formes de bâtiment
