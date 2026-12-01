@@ -1,4 +1,12 @@
 
+
+## 2026-12-01 — Espaces verts sur la géométrie dessinée
+*Fusionné dans develop*
+
+**Avant :** Sur un terrain à plusieurs zones, la roue utilisait la surface cadastrale et la conformité la surface dessinée : les espaces verts pouvaient différer.
+
+**Maintenant :** Tous les écrans utilisent la géométrie dessinée de la parcelle ; la surface cadastrale ne sert que s'il n'y a pas de dessin.
+
 ## 2026-12-01 — Un seul jeu de chiffres dans toute l'application
 *Fusionné dans develop*
 

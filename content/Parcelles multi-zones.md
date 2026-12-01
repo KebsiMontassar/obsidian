@@ -1,5 +1,12 @@
 
 
+## 2026-12-01 — Même calcul sur une ou plusieurs zones
+*Fusionné dans develop*
+
+**Avant :** Sur un terrain à plusieurs zones, la Version optimisée ne construisait que sur la première partie du terrain, et le placement des bâtiments ne suivait pas les mêmes règles qu'avec une seule zone.
+
+**Maintenant :** La Version optimisée utilise toutes les parties du terrain en respectant le plafond d'emprise de chaque zone, et le placement suit les mêmes règles dans tous les cas.
+
 ## 2026-12-01 — Chaque zone garde ses propres règles
 *Fusionné dans develop*
 

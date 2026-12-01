@@ -1,4 +1,10 @@
 
+## 2026-12-01 — Seules les vraies trémies sont déduites
+*Fusionné dans develop*
+
+**Avant :** Toute la surface de la cage d'escalier et de l'ascenseur était retirée de la surface de plancher à chaque étage.
+
+**Maintenant :** Seule l'ouverture réelle dans la dalle (trémie) est retirée. Deux réglages par bâtiment, « Ouverture de dalle d'un escalier » et « Ouverture de dalle d'un ascenseur », peuvent valoir zéro. Par défaut, l'escalier reprend la taille de la cage, affichée « à préciser », et l'ascenseur celle de sa gaine. Au rez-de-chaussée, rien n'est retiré sans sous-sol desservi.
 
 ## 2026-12-01 — Le moteur de génération utilise de vraies formes de bâtiment
 *Fusionné dans develop*

@@ -1,5 +1,12 @@
 
 
+## 2026-12-01 — Petits programmes de 1 à 3 logements
+*Fusionné dans develop*
+
+**Avant :** Pour 1 à 3 logements déclarés, la Version optimisée en construisait 4, car son plus petit module en contenait 4.
+
+**Maintenant :** Elle construit exactement le nombre déclaré, en réduisant le nombre de niveaux ; si c'est impossible, un avertissement le dit.
+
 ## 2026-12-01 — La Version optimisée atteint le nombre déclaré
 *Fusionné dans develop*
 

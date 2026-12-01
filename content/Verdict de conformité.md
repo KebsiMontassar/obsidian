@@ -1,5 +1,12 @@
 
 
+## 2026-12-01 — Revues enregistrées
+*Fusionné dans develop*
+
+**Avant :** Il n'existait aucun moyen de noter qu'une personne avait examiné un point à vérifier.
+
+**Maintenant :** Le propriétaire ou un administrateur peut enregistrer une revue sur chaque point à vérifier (note, document et version examinés, lien vers un justificatif). Elle s'affiche « Revue enregistrée — non vérifiée par Rotarchi » avec le rôle et la date. Une revue ne change jamais le statut : le point reste à vérifier et le projet reste « Vérifications requises ». L'historique est conservé ; si le document change de version, la revue est signalée comme ancienne.
+
 ## 2026-11-30 — Points à vérifier hors de Rotarchi
 *Fusionné dans develop*
 

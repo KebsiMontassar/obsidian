@@ -1,5 +1,30 @@
 ## 2026-12-01 — Documentation du réglage de répartition du stationnement
 
+## 2026-12-01 — Barème incomplet et suggestion de réduction
+*Fusionné dans develop*
+
+**Avant :** Une destination sans règle de stationnement comptait pour zéro place, et la suggestion « réduire le nombre de logements » appliquait un simple ratio.
+
+**Maintenant :** Une destination sans règle lue est listée et le stationnement est « à vérifier », jamais conforme par oubli. La suggestion recalcule le besoin avec les mêmes étapes (catégories, réduction, plafond). Sur un terrain à plusieurs zones, le ratio le plus exigeant est présenté comme une hypothèse de calcul : un manque qui n'existe que sous cette hypothèse est « à vérifier ».
+
+## 2026-12-01 — Catégories de logements et plafonds légaux
+*Fusionné dans develop*
+
+**Avant :** Tous les logements suivaient la même règle ; seul le logement social avait un plafond, et l'ordre entre réduction et plafond n'était pas montré.
+
+**Maintenant :** Le programme indique combien de logements sont locatifs aidés par l'État, LLI, BRS ou logements-foyers (le reste est du logement libre), ainsi que les résidences pour personnes âgées ou étudiantes avec leur capacité. Le calcul suit toujours l'ordre : obligation du PLU, puis réduction pour autopartage, puis plafond légal, et chaque étape est affichée. LLI, BRS et logements-foyers ne sont jamais plafonnés à 0,5 place. Un plafond légal est arrondi vers le bas, pour ne jamais exiger plus que la loi. Quand une condition n'est pas connue (distance aux transports, qualité de la desserte), le résultat est « à vérifier ».
+
+**Reste à décider :** L'arrondi vers le bas des plafonds est une lecture proposée, à confirmer.
+
+## 2026-12-01 — Places exigées, dessinées et réellement utilisables
+*Fusionné dans develop*
+
+**Avant :** Rotarchi comptait toutes les places dessinées comme conformes, même celles d'un sous-sol où l'on ne peut pas manœuvrer, d'une rampe trop courte ou d'un parking hors de la parcelle. Quand la Version optimisée ne logeait pas tout le stationnement, elle ne disait pas pourquoi.
+
+**Maintenant :** Rotarchi distingue les places exigées, les places dessinées et les places réellement utilisables, et dit pourquoi une place ne compte pas (manœuvre impossible, rampe, hors parcelle). Les places non utilisables restent visibles comme capacité théorique. La Version optimisée élargit le sous-sol quand le bâtiment est trop étroit pour manœuvrer, et indique la raison quand des places manquent (pas de place, rampe bloquée, sous-sol désactivé, nombre de niveaux maximal atteint). Les sous-sols sont limités à 3 niveaux.
+
+**Reste à décider :** Aucun contrôle ne vérifie encore qu'un parking est relié à une voie.
+
 ## 2026-12-01 — Stationnement calculé sur les logements déclarés, écart signalé
 *Fusionné dans develop*
 

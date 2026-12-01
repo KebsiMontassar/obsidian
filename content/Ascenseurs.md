@@ -1,5 +1,14 @@
 
 
+## 2026-12-01 — Seuls les étages de logement comptent
+*Fusionné dans develop*
+
+**Avant :** La règle comptait tous les étages, y compris les commerces ou bureaux.
+
+**Maintenant :** Seuls les étages de logement comptent, à partir du niveau le plus bas.
+
+**Reste à décider :** La desserte des sous-sols par l'ascenseur sera traitée plus tard, avec les ouvertures d'escalier.
+
 ## 2026-12-01 — La règle des ascenseurs suit la loi
 *Fusionné dans develop*
 

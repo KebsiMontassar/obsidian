@@ -1,4 +1,11 @@
 
+## 2026-12-01 — Majorant indicatif au lieu d'une valeur
+*Fusionné dans develop*
+
+**Avant :** Dans les bâtiments collectifs, la surface habitable affichait la surface de plancher, marquée « estimation ».
+
+**Maintenant :** Quand elle est plafonnée par la surface de plancher, elle s'affiche « SHAB non calculée — majorant indicatif », partout.
+
 ## 2026-12-01 — La surface habitable (SHAB) suit sa propre définition
 *Fusionné dans develop*
 

@@ -1,5 +1,12 @@
 
 
+## 2026-12-01 — Ce qu'on voit en glissant est ce qu'on obtient
+*Fusionné dans develop*
+
+**Avant :** L'aperçu pendant le glissement ne suivait pas les mêmes règles que le résultat final, le résultat arrivait avec un délai de 0,7 s et les bornes des roues grimpaient sans redescendre.
+
+**Maintenant :** L'aperçu, le résultat et la suggestion de maximum viennent du même calcul, avec les mêmes limites (parcelle, reculs, emprise par zone, hauteur depuis le terrain naturel, chevauchements). Le résultat s'applique dès qu'on relâche, et un seul « annuler » défait tout le geste. Les bornes restent fixes pendant le geste et suivent ensuite la valeur ; les roues des bâtiments ne sont plus toujours au milieu.
+
 ## 2026-12-01 — La conformité ne suit plus la roue pendant un glissement
 *Fusionné dans develop*
 
