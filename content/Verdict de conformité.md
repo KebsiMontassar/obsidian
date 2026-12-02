@@ -1,5 +1,14 @@
 
 
+## 2026-12-01 — Libellés sans promesse de conformité
+*Fusionné dans develop*
+
+**Avant :** Le verdict pouvait afficher « Faisable » ou « Excellent », ce qui laissait croire à une conformité établie.
+
+**Maintenant :** Le verdict dit « Conforme aux règles chiffrées contrôlées » ou « Règles chiffrées respectées — ce n'est pas un avis de conformité ». Une absence d'interdiction relevée est présentée comme un résultat de lecture, pas une conclusion juridique. Les décisions de calcul restantes sont listées dans les hypothèses de calcul.
+
+**Reste à décider :** L'arrondi vers le bas des plafonds de stationnement reste à confirmer.
+
 ## 2026-12-01 — Revues enregistrées
 *Fusionné dans develop*
 

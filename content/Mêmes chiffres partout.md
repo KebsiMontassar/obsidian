@@ -1,5 +1,12 @@
 
 
+## 2026-12-01 — Origine des valeurs et surfaces moyennes par bâtiment
+*Fusionné dans develop*
+
+**Avant :** La page des constantes ne montrait pas quand Rotarchi appliquait une autre valeur que celle saisie, et la surface moyenne du premier programme servait à tous les bâtiments.
+
+**Maintenant :** La page des constantes indique la valeur réellement appliquée et son origine (minimum légal PMR, moyenne du programme, largeur exigée par le PLU). Chaque bâtiment utilise la surface moyenne du programme qu'il porte ; la parcelle utilise une moyenne pondérée.
+
 ## 2026-12-01 — Espaces verts sur la géométrie dessinée
 *Fusionné dans develop*
 

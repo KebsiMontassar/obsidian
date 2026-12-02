@@ -1,3 +1,10 @@
+## 2026-12-02 — Arrondi des plafonds légaux confirmé
+*Fusionné dans develop*
+
+**Avant :** Un plafond légal fractionnaire était arrondi vers le bas (16,5 places donnaient 16), mais c'était une lecture proposée, signalée « à confirmer ».
+
+**Maintenant :** Le responsable produit a confirmé cette règle : un plafond est un maximum, il est toujours arrondi vers le bas pour ne jamais exiger plus que la loi. La mention « à confirmer » a disparu des hypothèses de calcul.
+
 ## 2026-12-01 — Documentation du réglage de répartition du stationnement
 
 ## 2026-12-01 — Barème incomplet et suggestion de réduction
@@ -13,8 +20,6 @@
 **Avant :** Tous les logements suivaient la même règle ; seul le logement social avait un plafond, et l'ordre entre réduction et plafond n'était pas montré.
 
 **Maintenant :** Le programme indique combien de logements sont locatifs aidés par l'État, LLI, BRS ou logements-foyers (le reste est du logement libre), ainsi que les résidences pour personnes âgées ou étudiantes avec leur capacité. Le calcul suit toujours l'ordre : obligation du PLU, puis réduction pour autopartage, puis plafond légal, et chaque étape est affichée. LLI, BRS et logements-foyers ne sont jamais plafonnés à 0,5 place. Un plafond légal est arrondi vers le bas, pour ne jamais exiger plus que la loi. Quand une condition n'est pas connue (distance aux transports, qualité de la desserte), le résultat est « à vérifier ».
-
-**Reste à décider :** L'arrondi vers le bas des plafonds est une lecture proposée, à confirmer.
 
 ## 2026-12-01 — Places exigées, dessinées et réellement utilisables
 *Fusionné dans develop*

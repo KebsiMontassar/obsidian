@@ -1,7 +1,18 @@
 
 Ce qui a changé dans Rotarchi, du plus récent au plus ancien. Chaque ligne renvoie vers sa note de thème.
 
+## 2026-12-02
+- [[Roues du simulateur]] — La SDP agrandit le bâtiment là où il y a de la place
+- [[Entrée des bâtiments]] — Le repère de l'entrée reste sur le bâtiment
+- [[Indicateurs clés]] — Stationnement, surface habitable et nombre d'éléments
+- [[Stationnement]] — Arrondi des plafonds légaux confirmé
+
 ## 2026-12-01
+- [[Roues du simulateur]] — Glissement fluide et hauteur par étages entiers
+- [[Surface de plancher (SDP)]] — Hauteur libre et autres déductions
+- [[Mêmes chiffres partout]] — Origine des valeurs et surfaces moyennes par bâtiment
+- [[Verdict de conformité]] — Libellés sans promesse de conformité
+- [[Espaces verts]] — Pleine terre et coefficient de biotope (CBS)
 - [[Entrée des bâtiments]] — Choisir la vraie entrée d'un bâtiment
 - [[Roues du simulateur]] — Ce qu'on voit en glissant est ce qu'on obtient
 - [[Parcelles multi-zones]] — Même calcul sur une ou plusieurs zones

@@ -1,5 +1,12 @@
 # Entrée des bâtiments
 
+## 2026-12-02 — Le repère de l'entrée reste sur le bâtiment
+*Fusionné dans develop*
+
+**Avant :** Après avoir choisi l'entrée d'un bâtiment ou l'accès sur la rue, le point restait collé au même endroit de l'écran : en tournant ou en déplaçant la vue, il ne suivait plus le bâtiment.
+
+**Maintenant :** Le repère reste sur la façade choisie (ou sur le point de la rue) quand on tourne, déplace ou zoome la vue.
+
 ## 2026-12-01 — Choisir la vraie entrée d'un bâtiment
 *Fusionné dans develop*
 

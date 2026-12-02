@@ -1,4 +1,12 @@
 
+
+## 2026-12-01 — Hauteur libre et autres déductions
+*Fusionné dans develop*
+
+**Avant :** La règle des 1,80 m comparait la hauteur d'étage plancher à plancher, et les parkings intérieurs, combles non aménageables, locaux techniques et caves ne pouvaient pas être déduits.
+
+**Maintenant :** La règle des 1,80 m porte sur la hauteur libre sous plafond. Chaque bâtiment peut indiquer des surfaces de stationnement intérieur, combles non aménageables, locaux techniques et caves, déduites avant les 10 %. Le détail du calcul s'ouvre par paragraphe du code (1° à 8°).
+
 ## 2026-12-01 — Seules les vraies trémies sont déduites
 *Fusionné dans develop*
 

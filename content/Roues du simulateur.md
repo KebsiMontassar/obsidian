@@ -1,4 +1,18 @@
+# Roues du simulateur
 
+## 2026-12-02 — La SDP agrandit le bâtiment là où il y a de la place
+*Fusionné dans develop*
+
+**Avant :** Augmenter la SDP agrandissait le bâtiment de la même façon dans toutes les directions. Dès qu'un côté touchait la limite de la parcelle, rien ne grandissait, même s'il restait beaucoup de place de l'autre côté ou en profondeur. Un refus pouvait aussi prendre plusieurs minutes à s'afficher.
+
+**Maintenant :** Quand l'agrandissement régulier ne suffit pas, Rotarchi essaie d'allonger ou d'élargir le bâtiment dans un seul sens, ou de le faire grandir depuis un côté ou un coin, et retient la forme la plus proche de la surface demandée, sans jamais sortir de la parcelle. Si aucune ne suffit, le refus s'affiche en moins d'une seconde avec la surface maximale qui tient sur le terrain.
+
+## 2026-12-01 — Glissement fluide et hauteur par étages entiers
+*Fusionné dans develop*
+
+**Avant :** Après le changement de calcul de l'aperçu, glisser une roue était très lent, et relâcher la hauteur d'un bâtiment le ramenait à sa hauteur d'origine sans explication.
+
+**Maintenant :** Le glissement est de nouveau fluide. La hauteur avance par étages entiers ; si l'étage de plus dépasse la hauteur autorisée (mesurée depuis le terrain naturel), la poignée s'arrête à la hauteur permise et un message explique le refus.
 
 ## 2026-12-01 — Ce qu'on voit en glissant est ce qu'on obtient
 *Fusionné dans develop*
