@@ -1,3 +1,21 @@
+# Stationnement
+
+## 2026-12-02 — La Version optimisée pose aussi son parking dans toute la parcelle
+*Fusionné dans develop*
+
+**Avant :** La Version optimisée posait son parking de surface uniquement dans la zone constructible, à 2 m des bâtiments, alors que la roue du Simulateur pouvait déjà utiliser toute la parcelle à 1 m.
+
+**Maintenant :** La Version optimisée suit la même règle : parking de surface dans toute la parcelle, à 1 m des bâtiments, toujours desservi et en respectant le minimum d'espaces verts. Sur plusieurs projets, cela donne plus de places en surface et parfois un sous-sol en moins. Les Versions optimisées existantes changent à leur prochaine régénération.
+
+## 2026-12-02 — Parking de surface posé partout dans la parcelle
+*Fusionné dans develop*
+
+**Avant :** Le parking posé automatiquement devait tenir dans la zone constructible, après les reculs du PLU, toujours sous la même orientation et avec au moins deux rangées de places. Sur un petit terrain, Rotarchi annonçait souvent « pas la place », même pour deux places, alors qu'on pouvait en poser à la main.
+
+**Maintenant :** Le parking de surface peut occuper toute la parcelle, hors bâtiments, voies et arbres, en gardant 1 m autour des bâtiments (les reculs du PLU visent les bâtiments, pas le stationnement de surface). Rotarchi essaie plusieurs orientations alignées sur les bords du terrain, pose une seule rangée pour quelques places, et quand le nombre demandé ne tient pas, pose le plus grand parking possible au lieu de rien.
+
+**Reste à décider :** Un PLU qui impose de planter la bande de recul sur rue n'est pas vérifié.
+
 ## 2026-12-02 — Arrondi des plafonds légaux confirmé
 *Fusionné dans develop*
 

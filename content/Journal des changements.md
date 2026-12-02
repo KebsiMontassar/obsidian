@@ -2,6 +2,12 @@
 Ce qui a changé dans Rotarchi, du plus récent au plus ancien. Chaque ligne renvoie vers sa note de thème.
 
 ## 2026-12-02
+- [[Roues du simulateur]] — Réorganisation autour des objets verrouillés et pour le stationnement
+- [[Stationnement]] — La Version optimisée pose aussi son parking dans toute la parcelle
+- [[Sécurité de la connexion]] — Le mot de passe n'apparaît plus jamais dans l'adresse
+- [[Programme des versions]] — Avertissement quand une version suit un ancien programme
+- [[Roues du simulateur]] — Réorganisation automatique du plan
+- [[Stationnement]] — Parking de surface posé partout dans la parcelle
 - [[Roues du simulateur]] — La SDP agrandit le bâtiment là où il y a de la place
 - [[Entrée des bâtiments]] — Le repère de l'entrée reste sur le bâtiment
 - [[Indicateurs clés]] — Stationnement, surface habitable et nombre d'éléments

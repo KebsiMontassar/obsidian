@@ -1,5 +1,21 @@
 # Roues du simulateur
 
+## 2026-12-02 — Réorganisation autour des objets verrouillés et pour le stationnement
+*Fusionné dans develop*
+
+**Avant :** La réorganisation automatique ne traitait que les logements et la surface de plancher, et ne se lançait pas du tout dès qu'un bâtiment était verrouillé ; la valeur demandée revenait parfois en arrière sans message.
+
+**Maintenant :** Les bâtiments et objets verrouillés restent exactement en place : le nouveau plan s'organise autour d'eux en respectant l'écart réglementaire, et leurs surfaces comptent dans la cible. Les places en surface et en sous-sol déclenchent aussi une réorganisation quand elles ne tiennent pas (bâtiment plus compact, niveaux de sous-sol en plus, jusqu'à trois). Rotarchi ne réduit jamais les logements ni la surface de plancher pour faire de la place au stationnement, et dit toujours pourquoi une demande ne peut pas être satisfaite.
+
+## 2026-12-02 — Réorganisation automatique du plan
+*Fusionné dans develop*
+
+**Avant :** Quand on demandait plus de logements ou de surface de plancher, Rotarchi ne faisait qu'agrandir le bâtiment là où il était. S'il était mal placé ou mal orienté, la demande était refusée, même si un autre plan aurait permis de l'atteindre.
+
+**Maintenant :** Si la cible ne tient pas en agrandissant sur place, Rotarchi réorganise le plan tout seul quand on relâche la roue : il replace et réoriente le bâtiment dans la zone constructible, ajuste son emprise et ses étages, et refait parkings et voies, en gardant les usages des étages, les arbres existants et les objets verrouillés. Un message résume ce qui a changé et un seul « Annuler » revient au plan d'avant. Si la cible est hors de portée, rien n'est appliqué : Rotarchi propose le maximum atteignable en réorganisant.
+
+**Reste à décider :** Les voies ou parkings dessinés à la main sont refaits par la réorganisation (les verrouiller pour les garder).
+
 ## 2026-12-02 — La SDP agrandit le bâtiment là où il y a de la place
 *Fusionné dans develop*
 
