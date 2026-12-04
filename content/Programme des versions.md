@@ -1,7 +1,7 @@
 # Programme des versions
 
 ## 2026-12-02 — Avertissement quand une version suit un ancien programme
-*Fusionné dans develop*
+*Fusionné dans develop et dans main*
 
 **Avant :** Une version gardait le programme du moment où elle avait été créée. Si le programme du projet changeait ensuite (par exemple de commerce à logement), seule la Version optimisée suivait ; les autres versions gardaient silencieusement les anciens usages, ce qui donnait des chiffres incompréhensibles (surface habitable à 0, déficit de logements).
 

@@ -1,7 +1,7 @@
 
 
 ## 2026-11-30 — La hauteur relative devient un contrôle de conformité
-*Fusionné dans develop*
+*Fusionné dans develop et dans main*
 
 **Avant :** La règle de « hauteur relative » (hauteur comparée à la largeur de la rue en façade) ne produisait qu'un avertissement dans la vue 3D, et était silencieusement ignorée lorsque la largeur de la rue était inconnue.
 
